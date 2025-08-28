@@ -1,0 +1,16 @@
+# Core dependencies
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+openai
+requests
+tqdm
+jupyter
+ipywidgets
+
+# For HuggingFace Embeddings (deprecated in langchain, but used in code)
+langchain-huggingface
+
+# Optional: For running notebooks
+notebook
